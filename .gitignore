@@ -1,0 +1,12 @@
+.dart_tool/
+.flutter-plugins-dependencies
+.idea/
+*.iml
+/build/
+**/android/.gradle
+**/android/local.properties
+**/android/key.properties
+*.jks
+# Claves de Supabase: cada quien crea el suyo a partir de env.example.json
+env.json
+.env
